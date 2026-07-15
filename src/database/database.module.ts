@@ -1,5 +1,5 @@
 import { Global, Module } from '@nestjs/common';
-import { databaseProvider, KYSELY_CONNECTION } from './database.provider.js';
+import { databaseProvider} from './database.provider.js';
 
 @Global()
 @Module({
